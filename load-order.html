@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Load Order | Shonk's Pocket Wastelands</title>
   <meta name="description" content="Tale of Two Wastelands on Android with GameNative and Droid Mod Loader.">
-  <link rel="stylesheet" href="assets/site.css?v=12">
+  <link rel="stylesheet" href="assets/site.css?v=13">
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -22,7 +22,11 @@
 <a href="report.html" class="">Reports</a>
 <a href="compatibility.html" class="">Compatibility</a>
 <a href="glossary.html" class="">Glossary</a>
-      </nav>
+
+      <form class="site-search" role="search" aria-label="Search this guide">
+        <input type="search" id="site-search-input" placeholder="Search" aria-label="Search this guide" aria-controls="site-search-results" autocomplete="off">
+        <ul id="site-search-results" class="search-results" hidden></ul>
+      </form>
     </div>
   </header>
   <main class="container" id="content" tabindex="-1">
@@ -39,10 +43,10 @@
 
 <h2>Four things that are easy to confuse</h2>
 <div class="card-grid">
-  <article class="card"><h3>plugins.txt</h3><p>Controls activation. DML writes only enabled plugin filenames, one per line, with no <code>*</code> prefix for TTW/New Vegas.</p></article>
-  <article class="card"><h3>loadorder.txt</h3><p>Records DML's full plugin list in app order, including disabled entries. Keep it as a reference, but do not treat it as the mechanism that orders TTW in-game.</p></article>
-  <article class="card"><h3>Plugin timestamps</h3><p>TTW uses New Vegas's system: ESM and ESP files are ordered by modification timestamp. Earlier timestamps load earlier; later timestamps load later.</p></article>
-  <article class="card"><h3>Mod priority</h3><p>Controls which mod wins loose-file conflicts. It is separate from plugin activation and plugin order.</p></article>
+  <article class="card"><h2>plugins.txt</h2><p>Controls activation. DML writes only enabled plugin filenames, one per line, with no <code>*</code> prefix for TTW/New Vegas.</p></article>
+  <article class="card"><h2>loadorder.txt</h2><p>Records DML's full plugin list in app order, including disabled entries. Keep it as a reference, but do not treat it as the mechanism that orders TTW in-game.</p></article>
+  <article class="card"><h2>Plugin timestamps</h2><p>TTW uses New Vegas's system: ESM and ESP files are ordered by modification timestamp. Earlier timestamps load earlier; later timestamps load later.</p></article>
+  <article class="card"><h2>Mod priority</h2><p>Controls which mod wins loose-file conflicts. It is separate from plugin activation and plugin order.</p></article>
 </div>
 
 <h2>Use LOOT as a check</h2>
@@ -150,6 +154,8 @@ YUPTTW.esm</pre>
       <br>This guide is unofficial and does not redistribute any game files or mods. Read each mod page before installing.
     </div>
   </footer>
-  <script src="copy.js?v=12" defer></script>
+  <script src="copy.js?v=13" defer></script>
+  <script src="search-index.js?v=13" defer></script>
+  <script src="search.js?v=13" defer></script>
 </body>
 </html>
